@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-01T20:58:38.657655+00:00",
+  "updated_at": "2026-12-03T02:09:52.615898+00:00",
   "repositories": {
     "ludashi": {
       "repository": "StevenMXZ/Winlator-Ludashi",
-      "sha": "947e284511fc031eb5b2aa2a1e35ab01f957181e",
-      "message": "Steam: Add custom download speed limit in MB/s",
-      "date": "2026-11-29T17:35:51Z"
+      "sha": "3c19563f7c2ed1674d1008f41f9ce7f754fc75be",
+      "message": "Shortcuts: Isolate game settings from container defaults",
+      "date": "2026-12-01T23:40:03Z"
     },
     "cmod": {
       "repository": "coffincolors/winlator",
