@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T18:04:15.655084+00:00",
+  "updated_at": "2026-12-11T19:28:22.733353+00:00",
   "repositories": {
     "ludashi": {
       "repository": "StevenMXZ/Winlator-Ludashi",
@@ -15,9 +15,9 @@
     },
     "vanilla": {
       "repository": "brunodev85/winlator",
-      "sha": "30aafbdb9eea47b92669201621e03cd2cf04540d",
-      "message": "Update box64 from installable components",
-      "date": "2026-11-02T17:20:47Z"
+      "sha": "21fb449e9792825dfbaa220c307c0da7f18d074d",
+      "message": "Update README.md",
+      "date": "2026-12-10T20:11:48Z"
     }
   }
 }
