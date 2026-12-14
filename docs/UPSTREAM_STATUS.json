@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-13T17:33:57.921650+00:00",
+  "updated_at": "2026-12-14T19:06:25.854796+00:00",
   "repositories": {
     "ludashi": {
       "repository": "StevenMXZ/Winlator-Ludashi",
-      "sha": "3c19563f7c2ed1674d1008f41f9ce7f754fc75be",
-      "message": "Shortcuts: Isolate game settings from container defaults",
-      "date": "2026-12-01T23:40:03Z"
+      "sha": "88d076dbd3c8353d7282472670b3eef088b26368",
+      "message": "Sidebar: Keep external cursor visible and uncaptured while drawer is open",
+      "date": "2026-12-13T21:52:23Z"
     },
     "cmod": {
       "repository": "coffincolors/winlator",
