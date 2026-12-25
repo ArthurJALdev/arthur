@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-24T10:16:49.992182+00:00",
+  "updated_at": "2026-12-25T10:26:02.618315+00:00",
   "repositories": {
     "ludashi": {
       "repository": "StevenMXZ/Winlator-Ludashi",
-      "sha": "88d076dbd3c8353d7282472670b3eef088b26368",
-      "message": "Sidebar: Keep external cursor visible and uncaptured while drawer is open",
-      "date": "2026-12-13T21:52:23Z"
+      "sha": "3e8911177537a1a9f702fdd2bed43f38708380e6",
+      "message": "Updater & CI: Build and update multiple package variants (cmod, vanilla, ludashi, pubg)",
+      "date": "2026-12-25T00:36:03Z"
     },
     "cmod": {
       "repository": "coffincolors/winlator",
