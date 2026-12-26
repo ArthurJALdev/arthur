@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-25T10:26:02.618315+00:00",
+  "updated_at": "2026-12-26T09:53:24.338596+00:00",
   "repositories": {
     "ludashi": {
       "repository": "StevenMXZ/Winlator-Ludashi",
-      "sha": "3e8911177537a1a9f702fdd2bed43f38708380e6",
-      "message": "Updater & CI: Build and update multiple package variants (cmod, vanilla, ludashi, pubg)",
-      "date": "2026-12-25T00:36:03Z"
+      "sha": "07446f45de7089829a51a534b110ca5010725f02",
+      "message": "Keep nsiproxy set to auto-start in WineUtils.changeServicesStatus",
+      "date": "2026-12-26T03:28:41Z"
     },
     "cmod": {
       "repository": "coffincolors/winlator",
