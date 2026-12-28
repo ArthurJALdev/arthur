@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-27T10:13:06.465630+00:00",
+  "updated_at": "2026-12-28T11:23:33.666130+00:00",
   "repositories": {
     "ludashi": {
       "repository": "StevenMXZ/Winlator-Ludashi",
-      "sha": "0cd19655d2038d422eb20622d868c0f47404aeef",
-      "message": "ludashix11: Accept Present acquire fence fd and synchronize EGL/DisplayX/Vulkan",
-      "date": "2026-12-27T03:58:39Z"
+      "sha": "ed625d37439038d26e2edd43e2fee7b9c0b98004",
+      "message": "Reduce Epic disk usage with streaming assembly and tighten GOG/Epic free-space checks",
+      "date": "2026-12-28T09:31:40Z"
     },
     "cmod": {
       "repository": "coffincolors/winlator",
