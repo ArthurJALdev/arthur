@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-29T10:54:19.056836+00:00",
+  "updated_at": "2026-12-30T10:40:49.474157+00:00",
   "repositories": {
     "ludashi": {
       "repository": "StevenMXZ/Winlator-Ludashi",
-      "sha": "ed625d37439038d26e2edd43e2fee7b9c0b98004",
-      "message": "Reduce Epic disk usage with streaming assembly and tighten GOG/Epic free-space checks",
-      "date": "2026-12-28T09:31:40Z"
+      "sha": "cf86c56312500e6a0a1bdc68db803c43a38917e6",
+      "message": "Add virtual CD-ROM drive X: symlink for wfm.exe ISO mounting",
+      "date": "2026-12-30T02:17:55Z"
     },
     "cmod": {
       "repository": "coffincolors/winlator",
