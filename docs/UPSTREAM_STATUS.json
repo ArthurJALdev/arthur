@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-30T10:40:49.474157+00:00",
+  "updated_at": "2026-12-31T10:48:45.278555+00:00",
   "repositories": {
     "ludashi": {
       "repository": "StevenMXZ/Winlator-Ludashi",
-      "sha": "cf86c56312500e6a0a1bdc68db803c43a38917e6",
-      "message": "Add virtual CD-ROM drive X: symlink for wfm.exe ISO mounting",
-      "date": "2026-12-30T02:17:55Z"
+      "sha": "638ed384180e1c99edbfa78d40c26b5e7c174211",
+      "message": "Merge pull request #852 from danyshs/fix/shortcut-rename-and-same-container-clone",
+      "date": "2026-12-31T10:48:01Z"
     },
     "cmod": {
       "repository": "coffincolors/winlator",
