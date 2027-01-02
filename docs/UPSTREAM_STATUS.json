@@ -1,11 +1,11 @@
 {
-  "updated_at": "2027-01-01T10:59:21.980872+00:00",
+  "updated_at": "2027-01-02T10:17:43.552102+00:00",
   "repositories": {
     "ludashi": {
       "repository": "StevenMXZ/Winlator-Ludashi",
-      "sha": "638ed384180e1c99edbfa78d40c26b5e7c174211",
-      "message": "Merge pull request #852 from danyshs/fix/shortcut-rename-and-same-container-clone",
-      "date": "2026-12-31T10:48:01Z"
+      "sha": "4e4e1cf2e109120f54ca4fa5294fa06e31cff819",
+      "message": "Set android-apk job name to match updater delta lookup",
+      "date": "2027-01-01T23:54:19Z"
     },
     "cmod": {
       "repository": "coffincolors/winlator",
